@@ -5,7 +5,7 @@
   "type": "module",
   "main": "./src/index.js",
   "bin": {
-    "cold-email-lint": "./bin/cold-email-lint.js"
+    "cold-email-lint": "bin/cold-email-lint.js"
   },
   "files": [
     "bin/",
