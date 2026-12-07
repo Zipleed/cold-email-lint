@@ -1,0 +1,29 @@
+{
+  "name": "cold-email-lint",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & Node.js library to audit B2B cold emails for deliverability killers, template fingerprinting (Outbound B2B Monoculture), CTA friction, and DNS readiness (SPF/DMARC/DKIM).",
+  "type": "module",
+  "main": "./src/index.js",
+  "bin": {
+    "cold-email-lint": "./bin/cold-email-lint.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "cold-email",
+    "b2b-outbound",
+    "deliverability",
+    "email-linter",
+    "dmarc",
+    "spf",
+    "dkim",
+    "outbound-monoculture",
+    "template-fingerprinting",
+    "cli"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
