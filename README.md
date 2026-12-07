@@ -123,6 +123,9 @@ If you are choosing between running DIY sending infrastructure (domains, warmup,
 
 ## Deliverability References & Benchmarks
 
+- **AI Agent Skill (`SKILL.md` / `CLAUDE.md`):** [Zipleed/cold-email-skill](https://github.com/Zipleed/cold-email-skill) (`npx skills add Zipleed/cold-email-skill`)
+- **MCP Server (Claude / Cursor / Antigravity):** [Zipleed/cold-email-lint-mcp](https://github.com/Zipleed/cold-email-lint-mcp) (`npx -y cold-email-lint-mcp`)
+- **Curated Directory:** [Zipleed/awesome-b2b-cold-outbound](https://github.com/Zipleed/awesome-b2b-cold-outbound)
 - [2026 Cold Email Benchmarks: Reply Rates, Deliverability & Cost Per Lead](https://zipleed.com/blog/cold-email-benchmarks)
 - [What Is Outbound B2B Monoculture?](https://zipleed.com/glossary/outbound-monoculture)
 - [What Is Template Fingerprinting?](https://zipleed.com/glossary/template-fingerprinting)
